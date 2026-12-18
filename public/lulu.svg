@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<rect width="120" height="120" rx="32" fill="#ffbbd5"/>
+<g stroke="#582f52" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#fffaf4" d="M17 61 Q14 42 23 25 Q27 18 46 34 Q60 30 75 34 Q94 16 99 27 Q105 43 103 61 C119 109 1 109 17 61Z"/>
+<path d="M40 60v5m40-5v5m-27 3q3 6 7 0 4 6 7 0M11 66l12 2m-11 11 11-4m86-9-12 2m11 11-11-4" fill="none"/>
+<g fill="#fa568f" transform="rotate(20 84 32)"><path d="M83 32Q54 5 64 44Q68 50 83 36Q110 53 104 21Q100 14 83 32Z"/><circle cx="84" cy="32" r="7"/></g></g>
+<path stroke="#ffa4bb" stroke-width="7" stroke-linecap="round" d="M32 73h6m44 0h6"/></svg>
